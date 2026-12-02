@@ -1,0 +1,115 @@
+# Carvão & brasas — mesma paleta da Waybar.
+[app]
+overall = { fg = "#f1d7bf" }
+
+[mgr]
+cwd = { fg = "#ffb278" }
+border_style = { fg = "#633424" }
+find_keyword = { fg = "#ffcc44", bold = true, underline = true }
+find_position = { fg = "#ff783f", bold = true }
+marker_copied = { fg = "#ffcc44", bg = "#ffcc44" }
+marker_cut = { fg = "#ff6254", bg = "#ff6254" }
+marker_marked = { fg = "#ffb278", bg = "#ffb278" }
+marker_selected = { fg = "#ff783f", bg = "#ff783f" }
+count_copied = { fg = "#17100e", bg = "#ffcc44" }
+count_cut = { fg = "#17100e", bg = "#ff6254" }
+count_selected = { fg = "#17100e", bg = "#ff783f" }
+
+[indicator]
+current = { fg = "#17100e", bg = "#ffcc44", bold = true }
+parent = { fg = "#ffcc44", bg = "#392117" }
+preview = { fg = "#ff783f", underline = true }
+padding = { open = " ", close = " " }
+
+[tabs]
+active = { fg = "#17100e", bg = "#ffcc44", bold = true }
+inactive = { fg = "#d9aa86", bg = "#241813" }
+sep_inner = { open = " ", close = " " }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#17100e", bg = "#ffcc44", bold = true }
+normal_alt = { fg = "#ffcc44", bg = "#392117" }
+select_main = { fg = "#17100e", bg = "#ff783f", bold = true }
+select_alt = { fg = "#ff783f", bg = "#392117" }
+unset_main = { fg = "#17100e", bg = "#ff6254", bold = true }
+unset_alt = { fg = "#ff6254", bg = "#392117" }
+
+[status]
+overall = { fg = "#f1d7bf", bg = "#241813" }
+perm_sep = { fg = "#967568" }
+perm_type = { fg = "#ffcc44" }
+perm_read = { fg = "#f5bf65" }
+perm_write = { fg = "#ff783f" }
+perm_exec = { fg = "#ffb278" }
+progress_label = { fg = "#f1d7bf", bold = true }
+progress_normal = { fg = "#ff783f", bg = "#392117" }
+progress_error = { fg = "#ff6254", bg = "#392117" }
+sep_left  = { open = " ", close = " " }
+sep_right = { open = " ", close = " " }
+
+[input]
+border = { fg = "#ff783f" }
+title = { fg = "#ffcc44" }
+value = { fg = "#f1d7bf" }
+selected = { fg = "#17100e", bg = "#ffcc44" }
+
+[which]
+border = { fg = "#633424" }
+cand = { fg = "#ffcc44" }
+rest = { fg = "#967568" }
+desc = { fg = "#f1d7bf" }
+separator_style = { fg = "#ff783f" }
+
+[confirm]
+border = { fg = "#ff783f" }
+title = { fg = "#ffcc44" }
+btn_yes = { fg = "#17100e", bg = "#ffcc44", bold = true }
+btn_no = { fg = "#f1d7bf", bg = "#392117" }
+
+[spot]
+border = { fg = "#633424" }
+title = { fg = "#ffcc44" }
+tbl_col = { fg = "#ff783f" }
+tbl_cell = { fg = "#17100e", bg = "#ffcc44" }
+
+[notify]
+title_info = { fg = "#ffb278" }
+title_warn = { fg = "#ffcc44" }
+title_error = { fg = "#ff6254" }
+
+[pick]
+border = { fg = "#633424" }
+active = { fg = "#ffcc44", bold = true }
+inactive = { fg = "#f1d7bf" }
+
+[cmp]
+border = { fg = "#633424" }
+active = { fg = "#17100e", bg = "#ffcc44" }
+inactive = { fg = "#f1d7bf" }
+
+[tasks]
+border = { fg = "#633424" }
+title = { fg = "#ffcc44" }
+hovered = { fg = "#ff783f", bold = true }
+
+[help]
+border = { fg = "#633424" }
+chord = { fg = "#ffcc44" }
+action = { fg = "#ffb278" }
+hovered = { fg = "#17100e", bg = "#ffcc44", bold = true }
+
+[filetype]
+rules = [
+    { mime = "**/image/*", fg = "#f5bf65" },
+    { mime = "**/{audio,video}/*", fg = "#ffb278" },
+    { mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#ff783f" },
+    { mime = "**/application/{pdf,doc,rtf}", fg = "#f3c9a5" },
+    { mime = "vfs/{absent,stale}", fg = "#967568" },
+    { url = "*", is = "orphan", fg = "#ff6254" },
+    { url = "*", is = "exec", fg = "#ffcc44" },
+    { url = "*", is = "dummy", fg = "#ff6254" },
+    { url = "*/", is = "dummy", fg = "#ff6254" },
+    { url = "*/", fg = "#ffb278", bold = true },
+    { url = "*", fg = "#f1d7bf" },
+]

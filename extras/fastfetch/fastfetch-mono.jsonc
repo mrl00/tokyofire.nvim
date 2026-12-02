@@ -1,0 +1,215 @@
+// Silver Sovereign — matches extras/starship/startship-mono.toml.
+// Silver/gray with rose and ruby accents; not strictly grayscale.
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "source": "arch_small",
+    "padding": {
+      "top": 1,
+      "left": 2
+    },
+    "color": {
+      "1": "38;2;198;205;208",
+      "2": "38;2;128;137;139"
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "38;2;128;137;139",
+      "title": "38;2;244;244;242",
+      "output": "38;2;231;232;230"
+    },
+    "percent": {
+      "type": 3,
+      "color": {
+        "green": "38;2;198;205;208",
+        "yellow": "38;2;193;154;156",
+        "red": "38;2;227;38;73"
+      }
+    },
+    "bar": {
+      "width": 12,
+      "color": {
+        "elapsed": "38;2;198;205;208",
+        "total": "38;2;52;56;58",
+        "border": "38;2;128;137;139"
+      }
+    },
+    "temp": {
+      "color": {
+        "green": "38;2;198;205;208",
+        "yellow": "38;2;193;154;156",
+        "red": "38;2;227;38;73"
+      }
+    },
+    "showErrors": false
+  },
+  "modules": [
+    "title",
+    {
+      "type": "custom",
+      "format": "──────────────────────────────────────────────────────────────────────",
+      "outputColor": "38;2;52;56;58"
+    },
+    {
+      "type": "custom",
+      "format": "╭  SISTEMA",
+      "outputColor": "38;2;128;137;139"
+    },
+    {
+      "type": "os",
+      "key": "├ 󰣇  OS\t\t"
+    },
+    {
+      "type": "host",
+      "key": "├ 󰌢  Host\t"
+    },
+    {
+      "type": "kernel",
+      "key": "├   Kernel\t"
+    },
+    {
+      "type": "uptime",
+      "key": "├   Uptime\t"
+    },
+    {
+      "type": "packages",
+      "key": "├ 󰏖  Pacotes\t"
+    },
+    {
+      "type": "bios",
+      "key": "╰ 󰍛  Firmware\t"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "╭ AMBIENTE GRÁFICO",
+      "outputColor": "38;2;128;137;139"
+    },
+    {
+      "type": "wm",
+      "key": "├ 󰖲  Compositor\t"
+    },
+    {
+      "type": "display",
+      "key": "├ 󰍹  Monitores\t"
+    },
+    {
+      "type": "shell",
+      "key": "├   Shell\t"
+    },
+    {
+      "type": "terminal",
+      "key": "├   Terminal\t"
+    },
+    {
+      "type": "terminalfont",
+      "key": "╰ 󰛖  Fonte term\t"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "╭ HARDWARE E DESEMPENHO",
+      "outputColor": "38;2;128;137;139"
+    },
+    {
+      "type": "cpu",
+      "key": "├ 󰻠  CPU\t\t",
+      "temp": true
+    },
+    {
+      "type": "cpuusage",
+      "key": "├ 󰘚  Uso CPU\t"
+    },
+    {
+      "type": "cpucache",
+      "key": "├ 󰆼  Cache CPU\t"
+    },
+    {
+      "type": "gpu",
+      "key": "├ 󰢮  GPU\t\t",
+      "temp": true
+    },
+    {
+      "type": "memory",
+      "key": "├ 󰍛  RAM\t\t"
+    },
+    {
+      "type": "swap",
+      "key": "╰ 󰓡  Swap\t"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "╭ ARMAZENAMENTO",
+      "outputColor": "38;2;128;137;139"
+    },
+    {
+      "type": "disk",
+      "key": "╰ 󰋊  Discos\t"
+    },
+    "break",
+    /*
+    {
+      "type": "custom",
+      "format": "╭ REDE",
+      "outputColor": "38;2;128;137;139"
+    },
+    {
+      "type": "localip",
+      "key": "╰ 󰩟  IP local\t"
+    },
+    {
+      "type": "wifi",
+      "key": "╰ 󰖩  Wi-Fi\t"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "╭   ENERGIA",
+      "outputColor": "38;2;128;137;139"
+    },
+    {
+      "type": "battery",
+      "key": "├  󰁹  Bateria\t"
+    },
+    {
+      "type": "poweradapter",
+      "key": "╰ 󰚥  Fonte\t"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "╭ APARÊNCIA",
+      "outputColor": "38;2;128;137;139"
+    },
+    {
+      "type": "theme",
+      "key": "├ 󰉼  Tema\t"
+    },
+    {
+      "type": "icons",
+      "key": "├ 󰀻  Ícones\t"
+    },
+    {
+      "type": "cursor",
+      "key": "╰ 󰇀  Cursor\t"
+    },
+    "break",
+    */
+    {
+      "type": "datetime",
+      "key": " 󰃰  Data e hora\t"
+    },
+    {
+      "type": "custom",
+      "format": "──────────────────────────────────────────────────────────────────────",
+      "outputColor": "38;2;52;56;58"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;52;56;58m■ \u001b[38;2;128;137;139m■ \u001b[38;2;165;185;190m■ \u001b[38;2;198;205;208m■ \u001b[38;2;231;232;230m■ \u001b[38;2;244;244;242m■ \u001b[38;2;227;38;73m■\u001b[0m"
+    }
+  ]
+}

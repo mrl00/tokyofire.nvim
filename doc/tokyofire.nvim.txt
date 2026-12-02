@@ -197,6 +197,8 @@ Extras ~
 
   eza                                 extras/eza
 
+  Fastfetch (configuration snapshot)   extras/fastfetch
+
   Fish                                extras/fish
 
   Fish Themes                         extras/fish_themes
@@ -241,6 +243,8 @@ Extras ~
 
   Slack                               extras/slack
 
+  Starship (Hell and Mono prompts)     extras/starship
+
   Spotify Player                      extras/spotify_player
 
   Sublime Text                        extras/sublime
@@ -261,6 +265,7 @@ Extras ~
 
   Vivaldi                             extras/vivaldi
 
+  Waybar                              extras/waybar
   WezTerm                             extras/wezterm
 
   Windows Terminal                    extras/windows_terminal

@@ -1,0 +1,98 @@
+/* Tokyo Fire Hell for Waybar
+ * https://github.com/mrl00/tokyofire.nvim/raw/main/extras/waybar/tokyofire_hell.css
+ * Import this file at the top of ~/.config/waybar/style.css.
+ */
+
+@define-color background #1c0f0a;
+@define-color foreground #fff0e5;
+@define-color surface #150b07;
+@define-color selection #331a12;
+@define-color muted #cc7755;
+@define-color accent #2FE2A6;
+@define-color urgent #dd3333;
+@define-color warning #ffbb33;
+@define-color success #ff8833;
+@define-color on_accent #160c08;
+
+@define-color color0 #160c08;
+@define-color color1 #ff4444;
+@define-color color2 #ff7744;
+@define-color color3 #ffbb33;
+@define-color color4 #ffeedd;
+@define-color color5 #ee3333;
+@define-color color6 #ff9966;
+@define-color color7 #eebb99;
+@define-color color8 #4a2218;
+@define-color color9 #ff6565;
+@define-color color10 #ff8e6e;
+@define-color color11 #ffcc87;
+@define-color color12 #ffffff;
+@define-color color13 #ff4343;
+@define-color color14 #ffad8b;
+@define-color color15 #fff0e5;
+
+window#waybar {
+  background-color: @background;
+  color: @foreground;
+}
+
+tooltip {
+  background-color: @surface;
+  color: @foreground;
+  border: 1px solid @accent;
+}
+
+tooltip label {
+  color: @foreground;
+}
+
+#workspaces button,
+#tags button {
+  background-color: transparent;
+  color: @muted;
+  border: none;
+  box-shadow: none;
+}
+
+#workspaces button:hover,
+#tags button:hover {
+  background-color: @selection;
+  color: @foreground;
+}
+
+#workspaces button.focused,
+#workspaces button.active,
+#tags button.focused {
+  background-color: @selection;
+  color: @accent;
+  box-shadow: inset 0 -2px @accent;
+}
+
+#workspaces button.urgent,
+#tags button.urgent,
+#battery.critical:not(.charging) {
+  background-color: @urgent;
+  color: @on_accent;
+}
+
+#mode,
+#submap {
+  background-color: @selection;
+  color: @accent;
+}
+
+#battery.warning:not(.charging) {
+  color: @warning;
+}
+
+#battery.charging,
+#battery.plugged {
+  color: @success;
+}
+
+#network.disconnected,
+#pulseaudio.muted,
+#wireplumber.muted,
+#idle_inhibitor.deactivated {
+  color: @muted;
+}

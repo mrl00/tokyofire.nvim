@@ -120,6 +120,7 @@ Includes [extra](#-extras) themes for
 | [(Better-)Discord](https://betterdiscord.app/) | [extras/discord](extras/discord) |
 | [Dunst](https://dunst-project.org/) | [extras/dunst](extras/dunst) |
 | [eza](https://eza.rocks) | [extras/eza](extras/eza) |
+| [Fastfetch](https://github.com/fastfetch-cli/fastfetch) | [extras/fastfetch](extras/fastfetch) (configuration snapshot) |
 | [Fish](https://fishshell.com/docs/current/index.html) | [extras/fish](extras/fish) |
 | [Fish Themes](https://fishshell.com/docs/current/interactive.html#syntax-highlighting) | [extras/fish_themes](extras/fish_themes) |
 | [Foot](https://codeberg.org/dnkl/foot) | [extras/foot](extras/foot) |
@@ -142,6 +143,7 @@ Includes [extra](#-extras) themes for
 | [process-compose](https://f1bonacc1.github.io/process-compose/) | [extras/process_compose](extras/process_compose) |
 | [QTerminal](https://github.com/lxqt/qterminal) | [extras/qterminal](extras/qterminal) |
 | [Slack](https://slack.com) | [extras/slack](extras/slack) |
+| [Starship](https://starship.rs/) | [extras/starship](extras/starship) (Hell and Mono prompt configurations) |
 | [Spotify Player](https://github.com/aome510/spotify-player) | [extras/spotify_player](extras/spotify_player) |
 | [Sublime Text](https://www.sublimetext.com/docs/themes) | [extras/sublime](extras/sublime) |
 | [Tailwind CSS (v4)](https://tailwindcss.com) | [extras/tailwindv4](extras/tailwindv4) |
@@ -152,6 +154,7 @@ Includes [extra](#-extras) themes for
 | [Vim](https://vimhelp.org/) | [extras/vim](extras/vim) |
 | [Vimium](https://vimium.github.io/) | [extras/vimium](extras/vimium) |
 | [Vivaldi](https://vivaldi.com) | [extras/vivaldi](extras/vivaldi) |
+| [Waybar](https://github.com/Alexays/Waybar) | [extras/waybar](extras/waybar) |
 | [WezTerm](https://wezfurlong.org/wezterm/config/files.html) | [extras/wezterm](extras/wezterm) |
 | [Windows Terminal](https://aka.ms/terminal-documentation) | [extras/windows_terminal](extras/windows_terminal) |
 | [Xfce Terminal](https://docs.xfce.org/apps/terminal/advanced) | [extras/xfceterm](extras/xfceterm) |

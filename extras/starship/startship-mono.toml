@@ -1,0 +1,122 @@
+# Silver Sovereign — dark fantasy / polished silver / ruby
+"$schema" = 'https://starship.rs/config-schema.json'
+palette = 'silver_sovereign'
+add_newline = true
+
+format = """
+[╭─](steel)[♛ ](bold silver)$username$hostname$directory$git_branch$git_status\
+$rust$java$golang$nodejs$python$c$docker_context$kubernetes\
+$fill$cmd_duration$time
+[╰─](steel)$character"""
+
+[palettes.silver_sovereign]
+obsidian = '#101010'
+onyx = '#1C1D1D'
+gunmetal = '#34383A'
+steel = '#80898B'
+silver = '#C6CDD0'
+pearl = '#E7E8E6'
+platinum = '#F4F4F2'
+moon = '#A5B9BE'
+rose = '#C19A9C'
+ruby = '#E32649'
+garnet = '#9B243E'
+
+[username]
+show_always = true
+style_user = 'bold pearl'
+style_root = 'bold ruby'
+format = '[$user]($style)'
+
+[hostname]
+ssh_only = false
+style = 'steel'
+format = '[@$hostname]($style) '
+
+[directory]
+style = 'bold platinum'
+format = '[❮ ](steel)[$path]($style)[$read_only]($read_only_style)[ ❯ ](steel)'
+truncation_length = 3
+truncation_symbol = '…/'
+read_only = ' 🔒'
+read_only_style = 'ruby'
+
+[git_branch]
+symbol = '⎇ '
+style = 'bold moon'
+format = '[$symbol$branch]($style) '
+
+[git_status]
+style = 'rose'
+format = '([$all_status$ahead_behind]($style) )'
+conflicted = '[×${count}](bold ruby)'
+ahead = '↑${count}'
+behind = '↓${count}'
+diverged = '↑${ahead_count}↓${behind_count}'
+untracked = '?${count}'
+stashed = '≡${count}'
+modified = '~${count}'
+staged = '+${count}'
+renamed = '»${count}'
+deleted = '−${count}'
+
+[rust]
+symbol = 'rs '
+style = 'rose'
+format = '[· $symbol$version]($style) '
+
+[java]
+symbol = 'java '
+style = 'silver'
+format = '[· $symbol$version]($style) '
+
+[golang]
+symbol = 'go '
+style = 'moon'
+format = '[· $symbol$version]($style) '
+
+[nodejs]
+symbol = 'node '
+style = 'silver'
+format = '[· $symbol$version]($style) '
+
+[python]
+symbol = 'py '
+style = 'moon'
+format = '[· $symbol$version]($style) '
+
+[c]
+symbol = 'c '
+style = 'silver'
+format = '[· $symbol$version]($style) '
+
+[docker_context]
+symbol = 'docker '
+style = 'moon'
+format = '[· $symbol$context]($style) '
+
+[kubernetes]
+disabled = false
+symbol = 'k8s '
+style = 'moon'
+format = '[· $symbol$context(::$namespace)]($style) '
+
+[fill]
+symbol = '─'
+style = 'gunmetal'
+
+[cmd_duration]
+min_time = 1000
+style = 'rose'
+format = ' [◷ $duration]($style)'
+
+[time]
+disabled = false
+time_format = '%H:%M'
+style = 'silver'
+format = ' [ $time ]($style)'
+
+[character]
+success_symbol = '[❯](bold silver)'
+error_symbol = '[❯](bold ruby)'
+vimcmd_symbol = '[❮](bold moon)'
