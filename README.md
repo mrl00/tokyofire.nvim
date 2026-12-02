@@ -24,7 +24,7 @@ Includes [extra](#-extras) themes for
 - Supports all major plugins.
 - Provides [TokyoFire](https://github.com/mrl00/tokyofire.nvim)
   [extras](#-extras) for numerous other applications.
-- Three styles: `fire` (default), `whitefire` (brighter text), and `hell` (intense warm colors).
+- Four styles: `fire` (default), `whitefire` (brighter text), `hell` (intense warm colors), and `mono` (black, white, and grayscale).
 
 <details>
 <summary>🎨 Supported Plugins</summary>
@@ -197,6 +197,7 @@ colorscheme tokyofire
 colorscheme tokyofire-fire
 colorscheme tokyofire-whitefire
 colorscheme tokyofire-hell
+colorscheme tokyofire-mono
 ```
 
 Some plugins need extra configuration to work with **TokyoFire**.
@@ -222,7 +223,7 @@ require('barbecue').setup {
 require('lualine').setup {
   options = {
     -- ... your lualine config
-    theme = 'tokyofire'  -- or 'tokyofire-fire', 'tokyofire-whitefire', 'tokyofire-hell'
+    theme = 'tokyofire'  -- or 'tokyofire-fire', 'tokyofire-whitefire', 'tokyofire-hell', 'tokyofire-mono'
     -- ... your lualine config
   }
 }
@@ -246,6 +247,7 @@ let g:lightline = {'colorscheme': 'tokyofire'}
 - `fire` (default) — balanced warm theme, midpoint between whitefire and hell
 - `whitefire` — same dark background with brighter text colors
 - `hell` — intense warm colors with strong reds and oranges
+- `mono` — pure black background, white foreground, and grayscale details without colored accents
 
 <details>
   <summary>Default Options</summary>

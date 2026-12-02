@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# TokyoFire Alacritty Colors
+# Theme: Tokyo Fire Mono
+# Upstream: https://github.com/mrl00/tokyofire.nvim/raw/main/extras/alacritty/tokyofire_mono.toml
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#000000'
+foreground = '#ffffff'
+
+# Normal colors
+[colors.normal]
+black = '#000000'
+red = '#f0f0f0'
+green = '#c8c8c8'
+yellow = '#d0d0d0'
+blue = '#ffffff'
+magenta = '#e8e8e8'
+cyan = '#e0e0e0'
+white = '#c0c0c0'
+
+# Bright colors
+[colors.bright]
+black = '#606060'
+red = '#fefefe'
+green = '#d6d6d6'
+yellow = '#dedede'
+blue = '#ffffff'
+magenta = '#f6f6f6'
+cyan = '#eeeeee'
+white = '#ffffff'

@@ -8,6 +8,13 @@ function M.generate(colors)
   colors.warning_bg = util.blend_bg(colors.warning, 0.1)
   colors.info_bg = util.blend_bg(colors.info, 0.1)
   local sublime = util.template(M.template, colors)
+  -- Legacy template literals must also stay achromatic in the mono style.
+  if colors._style == "mono" then
+    sublime = sublime:gsub("#(%x%x)(%x%x)(%x%x)", function(r, g, b)
+      local gray = math.floor(tonumber(r, 16) * 0.2126 + tonumber(g, 16) * 0.7152 + tonumber(b, 16) * 0.0722 + 0.5)
+      return string.format("#%02x%02x%02x", gray, gray, gray)
+    end)
+  end
   return sublime
 end
 

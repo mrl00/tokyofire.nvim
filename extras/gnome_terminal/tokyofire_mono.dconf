@@ -1,0 +1,18 @@
+# Import this theme as follows:
+# 1. Create a new profile for GNOME Terminal
+# 2. Copy the UUID of the new profile (bottom right corner of the preferences window)
+# 3. Replace <PROFILE_UUID> below with the copied UUID
+# 4. Execute `dconf load /org/gnome/terminal/legacy/profiles:/ < tokyofire_mono.dconf`
+
+[:<PROFILE_UUID>]
+background-color='rgb(0, 0, 0)'
+cursor-background-color='rgb(255, 255, 255)'
+cursor-colors-set=true
+cursor-foreground-color='rgb(0, 0, 0)'
+foreground-color='rgb(255, 255, 255)'
+highlight-background-color='rgb(255, 255, 255)'
+highlight-colors-set=true
+highlight-foreground-color='rgb(0, 0, 0)'
+palette=['rgb(96, 96, 96)', 'rgb(240, 240, 240)', 'rgb(200, 200, 200)', 'rgb(208, 208, 208)', 'rgb(255, 255, 255)', 'rgb(232, 232, 232)', 'rgb(224, 224, 224)', 'rgb(255, 255, 255)', 'rgb(96, 96, 96)', 'rgb(240, 240, 240)', 'rgb(200, 200, 200)', 'rgb(208, 208, 208)', 'rgb(255, 255, 255)', 'rgb(232, 232, 232)', 'rgb(224, 224, 224)', 'rgb(255, 255, 255)']
+use-theme-colors=false
+visible-name='Tokyo Fire Mono'

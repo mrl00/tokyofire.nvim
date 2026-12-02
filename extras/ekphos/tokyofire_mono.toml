@@ -1,0 +1,87 @@
+# Tokyo Fire Mono
+# Upstream: https://github.com/mrl00/tokyofire.nvim/raw/main/extras/ekphos/tokyofire_mono.toml
+
+[base]
+background = '#000000'
+background_secondary = '#000000'
+foreground = '#ffffff'
+muted = '#808080'
+
+[accent]
+primary = '#e0e0e0'
+secondary = '#e8e8e8'
+
+[semantic]
+error = '#f0f0f0'
+warning = '#d0d0d0'
+success = '#c8c8c8'
+info = '#e0e0e0'
+
+[ui]
+border = '#1c1c1c'
+border_focused = '#e0e0e0'
+selection = '#464646'
+cursor = '#ffffff'
+
+[ui.statusbar]
+background = '#000000'
+foreground = '#ffffff'
+brand = '#e0e0e0'
+mode = '#808080'
+separator = '#1c1c1c'
+
+[ui.dialog]
+background = '#000000'
+border = '#e0e0e0'
+title = '#e0e0e0'
+text = '#ffffff'
+
+[ui.sidebar]
+background = '#000000'
+item = '#c0c0c0'
+item_selected = '#e0e0e0'
+folder = '#e0e0e0'
+folder_expanded = '#e0e0e0'
+
+[ui.content]
+background = '#000000'
+text = '#ffffff'
+heading1 = '#e0e0e0'
+heading2 = '#c8c8c8'
+heading3 = '#d0d0d0'
+heading4 = '#e8e8e8'
+link = '#e0e0e0'
+link_invalid = '#f0f0f0'
+code = '#c8c8c8'
+code_background = '#000000'
+blockquote = '#808080'
+list_marker = '#e8e8e8'
+
+[ui.outline]
+background = '#000000'
+heading1 = '#e0e0e0'
+heading2 = '#c8c8c8'
+heading3 = '#d0d0d0'
+heading4 = '#e8e8e8'
+
+[ui.search]
+background = '#000000'
+border = '#e0e0e0'
+input = '#ffffff'
+match_highlight = '#d0d0d0'
+match_current = '#e0e0e0'
+match_count = '#808080'
+
+[ui.editor]
+heading1 = '#e0e0e0'
+heading2 = '#c8c8c8'
+heading3 = '#d0d0d0'
+heading4 = '#e8e8e8'
+heading5 = '#e0e0e0'
+heading6 = '#808080'
+code = '#c8c8c8'
+link = '#e0e0e0'
+blockquote = '#808080'
+list_marker = '#e8e8e8'
+bold = '#d0d0d0'
+italic = '#e0e0e0'

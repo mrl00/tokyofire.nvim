@@ -35,7 +35,7 @@ FEATURES                                *tokyofire.nvim-tokyo-fire-features*
 - Terminal colors.
 - Supports all major plugins.
 - Provides TokyoFire extras for numerous other applications.
-- Two styles: `fire` (default) and `whitefire` (brighter text).
+- Four styles: `fire` (default), `whitefire`, `hell`, and `mono` (grayscale).
 
 Supported Plugins ~
 
@@ -309,6 +309,8 @@ USAGE                                      *tokyofire.nvim-tokyo-fire-usage*
     " There are also colorschemes for the different styles.
     colorscheme tokyofire-fire
     colorscheme tokyofire-whitefire
+    colorscheme tokyofire-hell
+    colorscheme tokyofire-mono
 <
 
 Some plugins need extra configuration to work with **TokyoFire**.
@@ -355,7 +357,9 @@ CONFIGURATION                      *tokyofire.nvim-tokyo-fire-configuration*
 
   [!IMPORTANT] Set the configuration **BEFORE** loading the color scheme with
   `colorscheme tokyofire`.
-The theme offers two styles: `fire` and `whitefire`.
+The theme offers four styles: `fire`, `whitefire`, `hell`, and `mono`.
+The `mono` style uses a black background, white foreground, and grayscale
+details without colored accents. Extras include Ghostty's `tokyofire_mono`.
 
 The `whitefire` style is used when `{ style = "whitefire" }` is passed to
 `setup(options)`.
@@ -370,7 +374,7 @@ Default Options ~
     ---@field on_colors fun(colors: ColorScheme)
     ---@field on_highlights fun(highlights: tokyofire.Highlights, colors: ColorScheme)
     M.defaults = {
-      style = "fire", -- The theme comes in two styles: `fire` and `whitefire`
+      style = "fire", -- Available: `fire`, `whitefire`, `hell`, and `mono`
       transparent = false, -- Enable this to disable setting the background color
       terminal_colors = true, -- Configure the colors used when opening a `:terminal` in Neovim
       styles = {

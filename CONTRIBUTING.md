@@ -239,7 +239,7 @@ return M
    }
    ```
 
-3. Run the build script from the tokyofire plugin directory:
+3. Run the build script from the tokyofire plugin directory (use `scripts/build mono` to generate only the monochrome style):
 
    ```sh
    ./scripts/build

@@ -1,0 +1,16 @@
+assistant-output-color: "#ffffff"
+
+# see the aider extra README for more information about setting the `code-theme`
+# https://github.com/mrl00/tokyofire.nvim/blob/extras/aider/README.md
+# code-theme: tokyofire-mono
+
+completion-menu-color: "#ffffff"
+completion-menu-bg-color: "#000000"
+completion-menu-current-color: "#ffffff"
+completion-menu-current-bg-color: "#1c1c1c"
+
+tool-error-color: "#ffffff"
+tool-output-color: "#ffffff"
+tool-warning-color: "#d0d0d0"
+
+user-input-color: "#c8c8c8"

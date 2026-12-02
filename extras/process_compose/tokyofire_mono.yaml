@@ -1,0 +1,36 @@
+style:
+  name: tokyofire_mono
+  body:
+    fgColor: '#ffffff'
+    bgColor: '#000000'
+    secondaryTextColor: '#c0c0c0'
+    tertiaryTextColor: '#c0c0c0'
+    borderColor: '#404040'
+  stat_table:
+    keyFgColor: '#d0d0d0'
+    valueFgColor: '#ffffff'
+    logoColor: '#d0d0d0'
+  proc_table:
+    fgColor: '#ffffff'
+    fgWarning: '#d0d0d0'
+    fgPending: '#666666'
+    fgCompleted: '#c8c8c8'
+    fgError: '#ffffff'
+    headerFgColor: '#ffffff'
+  help:
+    fgColor: '#e0e0e0'
+    keyColor: '#ffffff'
+    hlColor: '#c8c8c8'
+    categoryFgColor: '#d0d0d0'
+  dialog:
+    fgColor: '#e0e0e0'
+    bgColor: '#000000'
+    contrastBgColor: '#000000'
+    attentionBgColor: '#ffffff'
+    buttonFgColor: '#000000'
+    buttonBgColor: '#1c1c1c'
+    buttonFocusFgColor: '#000000'
+    buttonFocusBgColor: '#ffffff'
+    labelFgColor: '#d0d0d0'
+    fieldFgColor: '#000000'
+    fieldBgColor: '#383838'

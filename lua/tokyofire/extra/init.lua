@@ -58,7 +58,8 @@ M.extras = {
   zellij           = { ext = "kdl", url = "https://zellij.dev/", label = "Zellij" },
 }
 
-function M.setup()
+---@param style? string Generate only this style when provided.
+function M.setup(style)
   local tokyofire = require("tokyofire.theme")
   vim.o.background = "dark"
 
@@ -67,7 +68,11 @@ function M.setup()
     fire = " Fire",
     whitefire = " White Fire",
     hell = " Hell",
+    mono = " Mono",
   }
+  if style then
+    styles = { [style] = assert(styles[style], "Unknown style: " .. style) }
+  end
 
   ---@type string[]
   local names = vim.tbl_keys(M.extras)
@@ -96,6 +101,6 @@ function M.setup()
     end
   end
 end
-M.setup()
+M.setup(arg and arg[1])
 
 return M

@@ -89,7 +89,9 @@ function M.brighten(color, lightness_amount, saturation_amount)
   hsl[3] = math.min(hsl[3] + (lightness_amount * 100), 100)
 
   -- Increase saturation a bit more to make the color more vivid
-  hsl[2] = math.min(hsl[2] + (saturation_amount * 100), 100)
+  local channels = rgb(color)
+  hsl[2] = channels[1] == channels[2] and channels[2] == channels[3] and 0
+    or math.min(hsl[2] + (saturation_amount * 100), 100)
 
   -- Convert the HSLuv back to hex and return
   return hsluv.hsluv_to_hex(hsl)
@@ -169,6 +171,7 @@ function M.cache.clear()
   uv.fs_unlink(M.cache.file("fire"))
   uv.fs_unlink(M.cache.file("whitefire"))
   uv.fs_unlink(M.cache.file("hell"))
+  uv.fs_unlink(M.cache.file("mono"))
 end
 
 return M

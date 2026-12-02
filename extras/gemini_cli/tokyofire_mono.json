@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Fire Mono",
+  "type": "custom",
+  "text": {
+    "primary": "#ffffff",
+    "secondary": "#c0c0c0",
+    "response": "#ffffff"
+  },
+  "background": {
+    "primary": "#000000",
+    "diff": {
+      "added": "#242424",
+      "removed": "#404040"
+    }
+  },
+  "border": {
+    "default": "#1c1c1c",
+    "focused": "#ffffff"
+  },
+  "ui": {
+    "comment": "#808080",
+    "symbol": "#c0c0c0",
+    "gradient": ["#ffffff", "#e8e8e8", "#e0e0e0"]
+  },
+  "Background": "#000000",
+  "Foreground": "#ffffff",
+  "LightBlue": "#e0e0e0",
+  "AccentBlue": "#e8e8e8",
+  "AccentPurple": "#ffffff",
+  "AccentCyan": "#e0e0e0",
+  "AccentGreen": "#e0e0e0",
+  "AccentYellow": "#c8c8c8",
+  "AccentRed": "#f0f0f0",
+  "DiffAdded": "#242424",
+  "DiffRemoved": "#404040",
+  "Comment": "#808080",
+  "Gray": "#c0c0c0",
+  "DarkGray": "#000000",
+  "GradientColors": ["#ffffff", "#e8e8e8", "#e0e0e0"]
+}

@@ -88,7 +88,7 @@ function M.generate(colors)
   --premium-perk-light-blue: ${blue1};
   --premium-perk-blue: ${blue};
   --premium-perk-green: ${hint};
-  --premium-perk-pink: ${pink};
+  --premium-perk-pink: ${magenta};
   --premium-perk-orange: ${orange};
   --status-green-400: ${hint};
   --button-danger-background: ${error};

@@ -1,0 +1,9 @@
+[Scheme]
+Name="tokyofire_mono"
+ColorBackground=#000000
+ColorForeground=#ffffff
+
+ColorSelectionBackground=#464646
+ColorSelection=#ffffff
+
+ColorPalette=#000000;#f0f0f0;#c8c8c8;#d0d0d0;#ffffff;#e8e8e8;#e0e0e0;#c0c0c0;#606060;#f0f0f0;#c8c8c8;#d0d0d0;#ffffff;#e8e8e8;#e0e0e0;#ffffff
