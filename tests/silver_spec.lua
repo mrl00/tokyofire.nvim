@@ -3,7 +3,7 @@ local Util = require("tokyofire.util")
 
 describe("Silver Sovereign", function()
   it("uses the original Starship palette", function()
-    local source = Util.read("extras/starship/startship-mono.toml"):lower()
+    local source = Util.read("extras/starship/startship-silver.toml"):lower()
     local function check(value)
       if type(value) == "table" then
         for _, item in pairs(value) do

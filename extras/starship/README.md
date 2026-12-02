@@ -1,7 +1,7 @@
-# Starship — Hell and Mono
+# Starship — Hell and Silver Sovereign
 
 These standalone **Starship 1.27.0** configurations include the **TokyoFire Hell**
-prompt and the personal **Silver Sovereign** mono prompt. They are not generated
+prompt and the personal **Silver Sovereign** prompt. They are not generated
 by `scripts/build`.
 
 | File | Purpose |
@@ -9,9 +9,9 @@ by `scripts/build`.
 | `startship-hell.toml` | Default configuration |
 | `startship-hell-ghostty.toml` | Ghostty variant; selected by `STARSHIP_CONFIG` when captured |
 | `startship-hell-kitty.toml` | Kitty variant; currently identical to the default |
-| `startship-mono.toml` | Original Silver Sovereign configuration |
-| `startship-mono-ghostty.toml` | Silver Sovereign for Ghostty |
-| `startship-mono-kitty.toml` | Silver Sovereign for Kitty |
+| `startship-silver.toml` | Original Silver Sovereign configuration |
+| `startship-silver-ghostty.toml` | Silver Sovereign for Ghostty |
+| `startship-silver-kitty.toml` | Silver Sovereign for Kitty |
 
 ## Hell
 
@@ -29,16 +29,16 @@ line. Otherwise, the three Hell configurations share the same layout and colors:
 A Nerd Font/Powerline-compatible terminal font and emoji support are recommended.
 Usernames, hostnames, and paths are detected at runtime, not stored in these files.
 
-## Mono / Silver Sovereign
+## Silver Sovereign
 
-The mono variants preserve the original `silver_sovereign` palette, two-line
+The Silver Sovereign variants preserve the original `silver_sovereign` palette, two-line
 layout, crown, Git information, language/container indicators, duration, and time.
-Despite the filename, this palette includes ruby and rose accents; it is not
+This palette includes ruby and rose accents; it is not
 the strictly grayscale TokyoFire `mono` palette.
 
 Ghostty and Kitty use the same configuration: the original symbols do not need
 terminal-specific Powerline substitutions. Use a font with the required Unicode
-glyphs. The original `startship-mono.toml` is left unchanged.
+glyphs. The base configuration is `startship-silver.toml`.
 
 ## Preview
 
@@ -50,10 +50,10 @@ STARSHIP_CONFIG="$PWD/extras/starship/startship-hell-ghostty.toml" starship prom
 
 Replace the filename to preview another variant.
 
-For the mono Ghostty variant:
+For the Silver Sovereign Ghostty variant:
 
 ```sh
-STARSHIP_CONFIG="$PWD/extras/starship/startship-mono-ghostty.toml" starship prompt
+STARSHIP_CONFIG="$PWD/extras/starship/startship-silver-ghostty.toml" starship prompt
 ```
 
 ## Installation
@@ -80,6 +80,6 @@ different configuration directory.
 
 Each Hell file selects `palette = "tokyofire_hell"` and defines the named colors in
 `[palettes.tokyofire_hell]` at the end. Edit that table to customize the palette.
-Mono files instead use `[palettes.silver_sovereign]`.
+Silver Sovereign files instead use `[palettes.silver_sovereign]`.
 These are standalone configurations, not automatically generated themes.
 The locally installed Starship configurations are not modified.

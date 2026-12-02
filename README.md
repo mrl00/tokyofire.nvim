@@ -143,7 +143,7 @@ Includes [extra](#-extras) themes for
 | [process-compose](https://f1bonacc1.github.io/process-compose/) | [extras/process_compose](extras/process_compose) |
 | [QTerminal](https://github.com/lxqt/qterminal) | [extras/qterminal](extras/qterminal) |
 | [Slack](https://slack.com) | [extras/slack](extras/slack) |
-| [Starship](https://starship.rs/) | [extras/starship](extras/starship) (Hell and Mono prompt configurations) |
+| [Starship](https://starship.rs/) | [extras/starship](extras/starship) (Hell and Silver Sovereign prompt configurations) |
 | [Spotify Player](https://github.com/aome510/spotify-player) | [extras/spotify_player](extras/spotify_player) |
 | [Sublime Text](https://www.sublimetext.com/docs/themes) | [extras/sublime](extras/sublime) |
 | [Tailwind CSS (v4)](https://tailwindcss.com) | [extras/tailwindv4](extras/tailwindv4) |

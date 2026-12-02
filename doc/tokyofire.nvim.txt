@@ -243,7 +243,7 @@ Extras ~
 
   Slack                               extras/slack
 
-  Starship (Hell and Mono prompts)     extras/starship
+  Starship (Hell and Silver prompts)   extras/starship
 
   Spotify Player                      extras/spotify_player
 
