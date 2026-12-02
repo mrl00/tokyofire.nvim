@@ -1,0 +1,215 @@
+/* Tokyo Fire Hell — Spicetify Theme */
+/* https://github.com/mrl00/tokyofire.nvim */
+
+/* === Glass Variables === */
+:root {
+  --backdrop: rgba(28, 15, 10, 0.7);
+  --backdrop-light: rgba(28, 15, 10, 0.5);
+  --backdrop-lighter: rgba(28, 15, 10, 0.35);
+  --backdrop-darker: rgba(15, 7, 4, 0.8);
+  --backdrop-blur: blur(20px);
+}
+
+/* === Override Encore Variables === */
+.encore-dark-theme,
+.encore-layout-themes,
+.encore-dark-theme .encore-announcement-set,
+.encore-bright-accent-set {
+  --background-highlight: var(--backdrop) !important;
+  --background-press: var(--backdrop-darker) !important;
+  --background-elevated-base: var(--backdrop) !important;
+  --background-elevated-highlight: var(--backdrop-darker) !important;
+  --background-elevated-press: var(--backdrop-lighter) !important;
+  --spice-card: rgba(51, 26, 18, 0.6) !important;
+}
+
+/* === Root Background === */
+.Root__top-container {
+  background: var(--backdrop-darker) !important;
+}
+
+.Root__main-view {
+  background-color: transparent !important;
+}
+
+/* === Navigation Bar === */
+.Root__nav-bar,
+.WBFaUw_oOfN2m4aTxggt {
+  background-color: transparent !important;
+}
+
+.TkqXOzhmCCuE6YI3hlgA,
+.WBFaUw_oOfN2m4aTxggt {
+  backdrop-filter: var(--backdrop-blur) !important;
+}
+
+.Root__nav-bar [fade="top"] {
+  mask-image: linear-gradient(transparent 0%, rgba(0, 0, 0, 1) 20%);
+}
+
+.Root__nav-bar [fade="full"] {
+  mask-image: linear-gradient(
+    transparent 0%,
+    rgba(0, 0, 0, 1) 12%,
+    rgba(0, 0, 0, 1) 92%,
+    transparent 100%
+  );
+}
+
+/* === Top Bar === */
+.main-topBar-background {
+  background: none !important;
+  backdrop-filter: var(--backdrop-blur) !important;
+}
+
+.main-topBar-overlay {
+  background-color: transparent !important;
+}
+
+.Root__globalNav {
+  background: none !important;
+}
+
+.Root__globalNav button {
+  background-color: var(--backdrop) !important;
+  border-radius: 8px;
+}
+
+/* === Sidebar === */
+#Desktop_LeftSidebar_Id {
+  background-color: transparent !important;
+}
+
+#Desktop_LeftSidebar_Id.yXlTmwlWtDebsivA1gM6 {
+  backdrop-filter: var(--backdrop-blur) !important;
+}
+
+.main-yourLibraryX-libraryContainer {
+  --background-highlight: rgba(255, 255, 255, 0.05) !important;
+  background: none !important;
+}
+
+/* === Now Playing Bar === */
+.Root__now-playing-bar {
+  background-color: var(--backdrop) !important;
+  backdrop-filter: var(--backdrop-blur) !important;
+  border-radius: 8px;
+  margin: 0 8px 8px;
+}
+
+.main-nowPlayingBar-nowPlayingBar {
+  height: 90px !important;
+}
+
+/* === Progress Bar === */
+.progress-bar {
+  --bg-color: rgba(255, 255, 255, 0.15);
+  --fg-color: var(--spice-button);
+}
+
+/* === Cards === */
+.main-card-card {
+  background-color: var(--backdrop) !important;
+  border-radius: 6px;
+}
+
+.main-card-card:hover {
+  background-color: var(--backdrop-lighter) !important;
+}
+
+/* === Search === */
+.x-searchInput-searchInputInput,
+.main-globalNav-searchInputContainer input {
+  background-color: var(--backdrop) !important;
+  border-radius: 8px !important;
+}
+
+/* === Modals === */
+.GenericModal__overlay > div[role="dialog"],
+.main-trackCreditsModal-container,
+.main-aboutRecsModal-container,
+.main-playlistEditDetailsModal-container {
+  background-color: rgba(28, 15, 10, 0.85) !important;
+  backdrop-filter: blur(18px) !important;
+  border-radius: 8px;
+}
+
+/* === Context Menu === */
+.main-popper-container {
+  background-color: rgba(15, 7, 4, 0.85) !important;
+  backdrop-filter: blur(25px) !important;
+}
+
+/* === Friend Activity === */
+.main-buddyFeed-container {
+  --background-base: var(--backdrop) !important;
+  border-radius: 8px;
+}
+
+/* === Now Playing Sidebar === */
+.main-nowPlayingView-section {
+  background-color: var(--backdrop);
+  backdrop-filter: var(--backdrop-blur) !important;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+/* === Home View === */
+.main-home-homeHeader {
+  background: none !important;
+}
+
+.view-homeShortcutsGrid-shortcut {
+  background-color: var(--backdrop);
+  border-radius: 4px;
+  transition: transform 0.2s ease;
+}
+
+.view-homeShortcutsGrid-shortcut:hover {
+  background: var(--backdrop-lighter);
+  transform: scale(1.02);
+}
+
+/* === Search Bar Container === */
+.main-globalNav-searchContainer button {
+  background-color: var(--backdrop) !important;
+  border-radius: 8px !important;
+}
+
+/* === Scrollbar === */
+::-webkit-scrollbar {
+  width: 8px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(51, 26, 18, 0.5) !important;
+  border-radius: 4px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 119, 51, 0.5) !important;
+}
+
+/* === Text Shadows for Readability === */
+.main-entityHeader-topbarTitle,
+.main-shelf-title,
+.main-entityHeader-titleButton,
+.main-entityHeader-metaData,
+.playlist-playlist-playlistDescription,
+.main-entityHeader-detailsText,
+.main-entityHeader-title,
+.main-trackInfo-name,
+.main-yourLibraryX-listRowSubtitle {
+  text-shadow: -1px 3px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* === Snackbars/Notifications === */
+.notistack-Snackbar > div:not(div.notistack-MuiContent) {
+  background-color: var(--backdrop-darker);
+  backdrop-filter: blur(10px) !important;
+  border-radius: 8px;
+}

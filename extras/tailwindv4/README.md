@@ -12,14 +12,14 @@ The Tokyo Fire theme as Tailwind CSS theme color variables. Compatible with vers
    /* styles.css or whatever your CSS file is named */
    @import "tailwindcss";
 
-   @import "./tokyonight_fire.css";
-   @import "./tokyonight_whitefire.css";
+   @import "./tokyofire_fire.css";
+   @import "./tokyofire_whitefire.css";
    ```
 
 3. Use the theme's colors where ever you would normally reference colors.
 
    ```html
-   <button class="border border-tokyonight-fire-border bg-tokyonight-fire-bg text-tokyonight-fire-fg">
+   <button class="border border-tokyofire-fire-border bg-tokyofire-fire-bg text-tokyofire-fire-fg">
      Click me!
    </button>
    ```
@@ -28,5 +28,5 @@ The Tokyo Fire theme as Tailwind CSS theme color variables. Compatible with vers
 
 Demos for each theme are available on Tailwind CSS's web playground:
 
-- [tokyonight_fire](https://play.tailwindcss.com/kHihIJmxtf)
-- [tokyonight_whitefire](https://play.tailwindcss.com/8yI7iYjuFj)
+- [tokyofire_fire](https://play.tailwindcss.com/kHihIJmxtf)
+- [tokyofire_whitefire](https://play.tailwindcss.com/8yI7iYjuFj)

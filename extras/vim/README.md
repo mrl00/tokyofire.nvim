@@ -3,13 +3,13 @@
 Clone the repo somewhere.
 
 ```sh
-git clone https://github.com/folke/tokyonight.nvim ~/projects/tokyonight.nvim
+git clone https://github.com/mrl00/tokyofire.nvim ~/projects/tokyofire.nvim
 ```
 
 Add the below to your `~/.vimrc` file.
 
 ```vim
 set termguicolors
-set rtp+=~/projects/tokyonight.nvim/extras/vim
-colorscheme tokyonight
+set rtp+=~/projects/tokyofire.nvim/extras/vim
+colorscheme tokyofire
 ```

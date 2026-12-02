@@ -1,0 +1,28 @@
+{
+  "name": "Tokyo Fire Fire",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#1b1310",
+    "colorPaletteOverrides": [
+      "#160f0d",
+      "#ff6e6c",
+      "#f89068",
+      "#fede6d",
+      "#fceed2",
+      "#f56d88",
+      "#fdaf8b",
+      "#dfbdba",
+      "#442821",
+      "#ff8685",
+      "#ffa181",
+      "#ffedbd",
+      "#fffdfb",
+      "#ff7f97",
+      "#ffc1a8",
+      "#fff4ee",
+    ],
+    "cursorColor": "#fff4ee",
+    "foregroundColor": "#fff4ee"
+  }
+}
+

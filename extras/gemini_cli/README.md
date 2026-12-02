@@ -1,10 +1,10 @@
-# Tokyo Night for Gemini CLI
+# Tokyo Fire for Gemini CLI
 
-This directory contains the Tokyo Night color scheme for the [Gemini CLI](https://github.com/google-gemini/gemini-cli).
+This directory contains the Tokyo Fire color scheme for the [Gemini CLI](https://github.com/google-gemini/gemini-cli).
 
 ## Installation
 
-1. Choose your preferred Tokyo Night style (Storm, Moon, Night, or Day).
+1. Choose your preferred Tokyo Fire style (Storm, Moon, Night, or Day).
 2. Open your Gemini CLI `settings.json` file. You can find this in:
    - **Linux/macOS:** `~/.gemini/settings.json`
    - **Windows:** `%USERPROFILE%\.gemini\settings.json`
@@ -13,7 +13,7 @@ This directory contains the Tokyo Night color scheme for the [Gemini CLI](https:
 ```json
 {
   "ui": {
-    "theme": "/absolute/path/to/tokyonight_night.json"
+    "theme": "/absolute/path/to/tokyofire_night.json"
   }
 }
 ```
@@ -24,20 +24,20 @@ Alternatively, you can copy the contents of the JSON file into the `ui.customThe
 {
   "ui": {
     "customThemes": {
-      "Tokyo Night": {
-        "name": "Tokyo Night",
+      "Tokyo Fire": {
+        "name": "Tokyo Fire",
         "type": "custom",
         ...
       }
     },
-    "theme": "Tokyo Night"
+    "theme": "Tokyo Fire"
   }
 }
 ```
 
 ## Styles
 
-- **tokyonight_storm.json**: Tokyo Night Storm (Dark)
-- **tokyonight_moon.json**: Tokyo Night Moon (Dark)
-- **tokyonight_night.json**: Tokyo Night (Dark)
-- **tokyonight_day.json**: Tokyo Night Day (Light)
+- **tokyofire_storm.json**: Tokyo Fire Storm (Dark)
+- **tokyofire_moon.json**: Tokyo Fire Moon (Dark)
+- **tokyofire_night.json**: Tokyo Fire (Dark)
+- **tokyofire_day.json**: Tokyo Fire Day (Light)

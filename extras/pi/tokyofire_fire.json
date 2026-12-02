@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Tokyo Fire Fire",
+  "colors": {
+    "accent": "#fceed2",
+    "border": "#d0957a",
+    "borderAccent": "#fdaf8b",
+    "borderMuted": "#160f0d",
+    "success": "#fa9c3a",
+    "error": "#de5152",
+    "warning": "#fede6d",
+    "muted": "#dfbdba",
+    "dim": "#a38176",
+    "text": "",
+    "thinkingText": "#b08379",
+
+    "selectedBg": "#664536",
+    "userMessageBg": "#150e0c",
+    "userMessageText": "",
+    "customMessageBg": "#150e0c",
+    "customMessageText": "",
+    "customMessageLabel": "#f56d88",
+    "toolPendingBg": "#30201b",
+    "toolSuccessBg": "#30201b",
+    "toolErrorBg": "#251613",
+    "toolTitle": "",
+    "toolOutput": "#dfbdba",
+
+    "mdHeading": "#fceed2",
+    "mdLink": "#f89068",
+    "mdLinkUrl": "#b08379",
+    "mdCode": "#fceed2",
+    "mdCodeBlock": "#150e0c",
+    "mdCodeBlockBorder": "#b08379",
+    "mdQuote": "#b08379",
+    "mdQuoteBorder": "#b08379",
+    "mdHr": "#fa933a",
+    "mdListBullet": "#fa933a",
+
+    "toolDiffAdded": "#4a3328",
+    "toolDiffRemoved": "#4c2321",
+    "toolDiffContext": "#442821",
+
+    "syntaxComment": "#b08379",
+    "syntaxKeyword": "#f56d88",
+    "syntaxFunction": "#fceed2",
+    "syntaxVariable": "#fff4ee",
+    "syntaxString": "#f89068",
+    "syntaxNumber": "#fa933a",
+    "syntaxType": "#fdb594",
+    "syntaxOperator": "#fed576",
+    "syntaxPunctuation": "#fed576",
+
+    "thinkingOff": "#725248",
+    "thinkingMinimal": "#a38176",
+    "thinkingLow": "#442821",
+    "thinkingMedium": "#fceed2",
+    "thinkingHigh": "#f56d88",
+    "thinkingXhigh": "#f56d88",
+
+    "bashMode": "#fa933a"
+  }
+}

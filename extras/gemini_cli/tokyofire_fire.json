@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Fire Fire",
+  "type": "custom",
+  "text": {
+    "primary": "#fff4ee",
+    "secondary": "#dfbdba",
+    "response": "#fff4ee"
+  },
+  "background": {
+    "primary": "#1b1310",
+    "diff": {
+      "added": "#4a3328",
+      "removed": "#4c2321"
+    }
+  },
+  "border": {
+    "default": "#30201b",
+    "focused": "#fceed2"
+  },
+  "ui": {
+    "comment": "#b08379",
+    "symbol": "#dfbdba",
+    "gradient": ["#fceed2", "#f56d88", "#fdaf8b"]
+  },
+  "Background": "#1b1310",
+  "Foreground": "#fff4ee",
+  "LightBlue": "#fdb594",
+  "AccentBlue": "#f56d88",
+  "AccentPurple": "#f56d88",
+  "AccentCyan": "#fdaf8b",
+  "AccentGreen": "#fa933a",
+  "AccentYellow": "#f89068",
+  "AccentRed": "#ff6e6c",
+  "DiffAdded": "#4a3328",
+  "DiffRemoved": "#4c2321",
+  "Comment": "#b08379",
+  "Gray": "#dfbdba",
+  "DarkGray": "#150e0c",
+  "GradientColors": ["#fceed2", "#f56d88", "#fdaf8b"]
+}

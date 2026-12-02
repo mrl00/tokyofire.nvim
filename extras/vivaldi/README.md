@@ -24,12 +24,12 @@ A script is included to build the theme files:
 If you prefer to manually create the theme files:
 
 1. Create a temporary directory
-2. Copy a theme JSON file (e.g., `tokyonight_fire.json`) to this directory
+2. Copy a theme JSON file (e.g., `tokyofire_fire.json`) to this directory
 3. Rename it to `settings.json`
 4. Zip the file: 
 
    ```bash
-   zip tokyonight_fire.zip settings.json
+   zip tokyofire_fire.zip settings.json
    ```
 
 5. Repeat for each theme variant
