@@ -172,6 +172,7 @@ function M.cache.clear()
   uv.fs_unlink(M.cache.file("whitefire"))
   uv.fs_unlink(M.cache.file("hell"))
   uv.fs_unlink(M.cache.file("mono"))
+  uv.fs_unlink(M.cache.file("silver"))
 end
 
 return M

@@ -1,0 +1,40 @@
+{
+  "name": "Tokyo Fire Silver Sovereign",
+  "type": "custom",
+  "text": {
+    "primary": "#e7e8e6",
+    "secondary": "#c6cdd0",
+    "response": "#e7e8e6"
+  },
+  "background": {
+    "primary": "#101010",
+    "diff": {
+      "added": "#2c2e2f",
+      "removed": "#45161e"
+    }
+  },
+  "border": {
+    "default": "#1c1d1d",
+    "focused": "#e7e8e6"
+  },
+  "ui": {
+    "comment": "#80898b",
+    "symbol": "#c6cdd0",
+    "gradient": ["#e7e8e6", "#c6cdd0", "#c6cdd0"]
+  },
+  "Background": "#101010",
+  "Foreground": "#e7e8e6",
+  "LightBlue": "#a5b9be",
+  "AccentBlue": "#c6cdd0",
+  "AccentPurple": "#f4f4f2",
+  "AccentCyan": "#c6cdd0",
+  "AccentGreen": "#c19a9c",
+  "AccentYellow": "#c6cdd0",
+  "AccentRed": "#e32649",
+  "DiffAdded": "#2c2e2f",
+  "DiffRemoved": "#45161e",
+  "Comment": "#80898b",
+  "Gray": "#c6cdd0",
+  "DarkGray": "#101010",
+  "GradientColors": ["#e7e8e6", "#c6cdd0", "#c6cdd0"]
+}

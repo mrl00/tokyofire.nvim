@@ -1,0 +1,87 @@
+# Tokyo Fire Silver Sovereign
+# Upstream: https://github.com/mrl00/tokyofire.nvim/raw/main/extras/ekphos/tokyofire_silver.toml
+
+[base]
+background = '#101010'
+background_secondary = '#101010'
+foreground = '#e7e8e6'
+muted = '#80898b'
+
+[accent]
+primary = '#c19a9c'
+secondary = '#c6cdd0'
+
+[semantic]
+error = '#e32649'
+warning = '#c19a9c'
+success = '#c6cdd0'
+info = '#c6cdd0'
+
+[ui]
+border = '#1c1d1d'
+border_focused = '#c19a9c'
+selection = '#1e2021'
+cursor = '#e7e8e6'
+
+[ui.statusbar]
+background = '#101010'
+foreground = '#e7e8e6'
+brand = '#c19a9c'
+mode = '#80898b'
+separator = '#1c1d1d'
+
+[ui.dialog]
+background = '#101010'
+border = '#c19a9c'
+title = '#c19a9c'
+text = '#e7e8e6'
+
+[ui.sidebar]
+background = '#101010'
+item = '#c6cdd0'
+item_selected = '#c19a9c'
+folder = '#c6cdd0'
+folder_expanded = '#c6cdd0'
+
+[ui.content]
+background = '#101010'
+text = '#e7e8e6'
+heading1 = '#c19a9c'
+heading2 = '#c6cdd0'
+heading3 = '#c19a9c'
+heading4 = '#c6cdd0'
+link = '#c6cdd0'
+link_invalid = '#e32649'
+code = '#c6cdd0'
+code_background = '#101010'
+blockquote = '#80898b'
+list_marker = '#c6cdd0'
+
+[ui.outline]
+background = '#101010'
+heading1 = '#c19a9c'
+heading2 = '#c6cdd0'
+heading3 = '#c19a9c'
+heading4 = '#c6cdd0'
+
+[ui.search]
+background = '#101010'
+border = '#c19a9c'
+input = '#e7e8e6'
+match_highlight = '#c19a9c'
+match_current = '#c19a9c'
+match_count = '#80898b'
+
+[ui.editor]
+heading1 = '#c19a9c'
+heading2 = '#c6cdd0'
+heading3 = '#c19a9c'
+heading4 = '#c6cdd0'
+heading5 = '#c6cdd0'
+heading6 = '#80898b'
+code = '#c6cdd0'
+link = '#c6cdd0'
+blockquote = '#80898b'
+list_marker = '#c6cdd0'
+bold = '#c19a9c'
+italic = '#c6cdd0'

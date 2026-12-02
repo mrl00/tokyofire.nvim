@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Tokyo Fire Silver Sovereign",
+  "colors": {
+    "accent": "#e7e8e6",
+    "border": "#87979b",
+    "borderAccent": "#c6cdd0",
+    "borderMuted": "#0d0d0d",
+    "success": "#a5b9be",
+    "error": "#e32649",
+    "warning": "#c19a9c",
+    "muted": "#c6cdd0",
+    "dim": "#a5b9be",
+    "text": "",
+    "thinkingText": "#80898b",
+
+    "selectedBg": "#1e2021",
+    "userMessageBg": "#101010",
+    "userMessageText": "",
+    "customMessageBg": "#101010",
+    "customMessageText": "",
+    "customMessageLabel": "#f4f4f2",
+    "toolPendingBg": "#1c1d1d",
+    "toolSuccessBg": "#1c1d1d",
+    "toolErrorBg": "#1b1113",
+    "toolTitle": "",
+    "toolOutput": "#c6cdd0",
+
+    "mdHeading": "#e7e8e6",
+    "mdLink": "#a5b9be",
+    "mdLinkUrl": "#80898b",
+    "mdCode": "#e7e8e6",
+    "mdCodeBlock": "#101010",
+    "mdCodeBlockBorder": "#80898b",
+    "mdQuote": "#80898b",
+    "mdQuoteBorder": "#80898b",
+    "mdHr": "#c19a9c",
+    "mdListBullet": "#c19a9c",
+
+    "toolDiffAdded": "#2c2e2f",
+    "toolDiffRemoved": "#45161e",
+    "toolDiffContext": "#34383a",
+
+    "syntaxComment": "#80898b",
+    "syntaxKeyword": "#f4f4f2",
+    "syntaxFunction": "#e7e8e6",
+    "syntaxVariable": "#e7e8e6",
+    "syntaxString": "#c6cdd0",
+    "syntaxNumber": "#c19a9c",
+    "syntaxType": "#a5b9be",
+    "syntaxOperator": "#c6cdd0",
+    "syntaxPunctuation": "#c6cdd0",
+
+    "thinkingOff": "#80898b",
+    "thinkingMinimal": "#a5b9be",
+    "thinkingLow": "#34383a",
+    "thinkingMedium": "#e7e8e6",
+    "thinkingHigh": "#c6cdd0",
+    "thinkingXhigh": "#f4f4f2",
+
+    "bashMode": "#c19a9c"
+  }
+}

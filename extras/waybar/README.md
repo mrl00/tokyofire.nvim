@@ -1,6 +1,6 @@
 # TokyoFire for Waybar
 
-Available styles: `fire`, `whitefire`, `hell`, and `mono`.
+Available styles: `fire`, `whitefire`, `hell`, `mono`, and `silver` (Silver Sovereign).
 
 Copy the desired CSS file to your Waybar configuration directory:
 

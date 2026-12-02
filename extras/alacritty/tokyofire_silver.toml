@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# TokyoFire Alacritty Colors
+# Theme: Tokyo Fire Silver Sovereign
+# Upstream: https://github.com/mrl00/tokyofire.nvim/raw/main/extras/alacritty/tokyofire_silver.toml
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#101010'
+foreground = '#e7e8e6'
+
+# Normal colors
+[colors.normal]
+black = '#0d0d0d'
+red = '#e32649'
+green = '#c6cdd0'
+yellow = '#c19a9c'
+blue = '#e7e8e6'
+magenta = '#c6cdd0'
+cyan = '#c6cdd0'
+white = '#c6cdd0'
+
+# Bright colors
+[colors.bright]
+black = '#34383a'
+red = '#f63555'
+green = '#d6dbdd'
+yellow = '#c9a9ab'
+blue = '#f6f6f5'
+magenta = '#d6dbdd'
+cyan = '#d6dbdd'
+white = '#e7e8e6'

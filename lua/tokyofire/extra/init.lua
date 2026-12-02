@@ -70,6 +70,7 @@ function M.setup(style)
     whitefire = " White Fire",
     hell = " Hell",
     mono = " Mono",
+    silver = " Silver Sovereign",
   }
   if style then
     styles = { [style] = assert(styles[style], "Unknown style: " .. style) }

@@ -1,0 +1,519 @@
+.theme-light,
+.theme-dark {
+  --header-primary: #e7e8e6;
+  --header-secondary: #c6cdd0;
+  --text-normal: #e7e8e6;
+  --text-muted: #c6cdd0;
+  --text-link: #e7e8e6;
+  --text-link-low-saturation: #c6cdd0;
+  --text-positive: #a5b9be;
+  --text-warning: #c19a9c;
+  --text-danger: #e32649;
+  --text-brand: #e7e8e6;
+  --background-primary: #101010;
+  --bg-base-primary: #101010;
+  --background-secondary: #101010;
+  --background-secondary-alt: #101010;
+  --background-tertiary: #101010;
+  --background-accent: #34383a;
+  --background-floating: #101010;
+  --background-nested-floating: #101010;
+  --background-mobile-primary: #101010;
+  --background-mobile-secondary: #101010;
+  --bg-base-secondary: #101010;
+  --bg-surface-raised: #101010;
+  --home-background: #101010;
+  --chat-background: #101010;
+  --chat-border: #1c1d1d;
+  --chat-input-container-background: #101010;
+  --background-modifier-hover: #80898b26;
+  --background-modifier-selected: #80898b32;
+  --background-modifier-accent: #80898b42;
+  --background-modifier-active: #80898b2B;
+  --info-positive-background: #c6cdd026;
+  --info-positive-foreground: #a5b9be;
+  --info-positive-text: #e7e8e6;
+  --brand-500: #34383a;
+  --brand-560: #e7e8e6;
+  --info-warning-background: #c19a9c26;
+  --info-warning-foreground: #c19a9c;
+  --info-warning-text: #e7e8e6;
+  --info-danger-background:#e3264926;
+  --info-danger-foreground: #e32649;
+  --info-danger-text: #e7e8e6;
+  --info-help-background: #c6cdd026;
+  --info-help-foreground: #a5b9be;
+  --info-help-text: #e7e8e6;
+  --status-positive-background: #a5b9be;
+  --status-positive-text: #101010;
+  --status-warning-background: #c19a9c;
+  --status-warning-text: #101010;
+  --status-danger-background: #e32649;
+  --status-danger-text: #101010;
+  --status-danger: #e32649;
+  --status-positive: #a5b9be;
+  --status-warning: #c19a9c;
+  --status-yellow-400: #c19a9c;
+  --status-green-600: #a5b9be;
+  --primary-dark-600: #101010;
+  --status-yellow-560: #c19a9c;
+  --status-red-500: #e32649;
+  --status-red-530: #e32649;
+  --status-yellow-500: #c19a9c;
+  --black-500: #1c1d1d;
+  --green-360: #a5b9be;
+  --yellow-360: #c19a9c;
+  --yellow-300: #c19a9c;
+  --red-400: #e32649;
+  --primary-100: #a5b9be;
+  --primary-300: #a5b9be;
+  --primary-400: #a5b9be;
+  --primary-dark-700: #1c1d1d;
+  --primary-800: #1c1d1d;
+  --status-green-560: #a5b9be;
+  --white-400: #e7e8e6;
+  --white-500: #e7e8e6;
+  --guild-boosting-pink: #c6cdd0;
+  --premium-perk-yellow: #c19a9c;
+  --premium-perk-purple: #f4f4f2;
+  --premium-perk-dark-blue: #e7e8e6;
+  --premium-perk-light-blue: #a5b9be;
+  --premium-perk-blue: #e7e8e6;
+  --premium-perk-green: #a5b9be;
+  --premium-perk-pink: #c6cdd0;
+  --premium-perk-orange: #c19a9c;
+  --status-green-400: #a5b9be;
+  --button-danger-background: #e32649;
+  --button-danger-background-hover: #e32649;
+  --button-danger-background-active: #c6cdd0;
+  --button-danger-background-disabled: #e32649;
+  --button-positive-background: #a5b9be;
+  --button-positive-background-hover: #a5b9be;
+  --button-positive-background-active: #80898b;
+  --button-positive-background-disabled: #a5b9be;
+  --button-secondary-background: #80898b;
+  --button-secondary-background-hover: #34383a;
+  --button-secondary-background-active: #34383a;
+  --button-secondary-background-disabled: #a5b9be;
+  --button-outline-danger-text: #e7e8e6;
+  --button-outline-danger-border: #e32649;
+  --button-outline-danger-background: transparent;
+  --button-outline-danger-background-hover: #e32649;
+  --button-outline-danger-text-hover: #101010;
+  --button-outline-danger-border-hover: #e32649;
+  --button-outline-danger-background-active: #e32649;
+  --button-outline-danger-text-active: #101010;
+  --button-outline-danger-border-active: #e32649;
+  --button-outline-positive-text: #e7e8e6;
+  --button-outline-positive-border: #a5b9be;
+  --button-outline-positive-background: transparent;
+  --button-outline-positive-background-hover: #c6cdd0;
+  --button-outline-positive-text-hover: #101010;
+  --button-outline-positive-border-hover: #c6cdd0;
+  --button-outline-positive-background-active: #a5b9be;
+  --button-outline-positive-text-active: #101010;
+  --button-outline-positive-border-active: #c6cdd0;
+  --button-outline-brand-text: #e7e8e6;
+  --button-outline-brand-border: #e7e8e6;
+  --button-outline-brand-background: transparent;
+  --button-outline-brand-background-hover: #a5b9be;
+  --button-outline-brand-text-hover: #101010;
+  --button-outline-brand-border-hover: #a5b9be;
+  --button-outline-brand-background-active: #e7e8e6;
+  --button-outline-brand-text-active: #101010;
+  --button-outline-brand-border-active: #a5b9be;
+  --button-outline-primary-text: #e7e8e6;
+  --button-outline-primary-border: #80898b;
+  --button-outline-primary-background: transparent;
+  --button-outline-primary-background-hover: #80898b;
+  --button-outline-primary-text-hover: #101010;
+  --button-outline-primary-border-hover: #80898b;
+  --button-outline-primary-background-active: #80898b;
+  --button-outline-primary-text-active: #101010;
+  --button-outline-primary-border-active: #80898b;
+  --modal-background: #101010;
+  --modal-footer-background: #1c1d1d;
+  --scrollbar-thin-thumb: #e7e8e6;
+  --scrollbar-thin-track: transparent;
+  --scrollbar-auto-thumb: #e7e8e6;
+  --scrollbar-auto-track: #1c1d1d;
+  --scrollbar-auto-scrollbar-color-thumb: #e7e8e6;
+  --scrollbar-auto-scrollbar-color-track: #1c1d1d;
+  --input-background: #1c1d1d;
+  --input-placeholder-text: #a5b9be;
+  --logo-primary: #e7e8e6;
+  --control-brand-foreground: #e7e8e6;
+  --control-brand-foreground-new: #e7e8e6;
+  --mention-foreground: #e7e8e6;
+  --mention-background: #34383a;
+  --background-mentioned: #c19a9c19;
+  --background-mentioned-hover: #c19a9c14;
+  --background-message-hover: #1010103F;
+  --background-message-automod: #c6cdd00C;
+  --background-message-automod-hover: #c6cdd019;
+  --background-message-highlight: #e7e8e614;
+  --background-message-highlight-hover: #e7e8e60F;
+  --channels-default: #c6cdd0;
+  --channel-icon: #e7e8e699;
+  --channel-text-area-placeholder: #80898b7F;
+  --channeltextarea-background: #101010;
+  --activity-card-background: #1c1d1d;
+  --textbox-markdown-syntax: #e7e8e6;
+  --spoiler-revealed-background: #1c1d1d;
+  --spoiler-hidden-background: #80898b;
+  --android-navigation-bar-background: #1c1d1d;
+  --android-ripple: #0d0d0d4C;
+  --bg-mod-faint: #101010;
+  --bg-mod-subtle: #34383a;
+  --focus-primary: #e7e8e6;
+  --interactive-normal: #e7e8e6;
+  --interactive-muted: #80898b4C;
+  --interactive-hover: #e7e8e6;
+  --interactive-active: #e7e8e6;
+  --search-popout-option-non-text-color: #c6cdd0;
+  --__spoiler-background-color--hidden: #34383a;
+  --__spoiler-warning-background-color: #f4f4f2;
+}
+
+div[class*="autocomplete_"] {
+    background-color: #101010 !important;
+}
+
+div[class*="autocomplete_"]
+div[class*="categoryHeader"] {
+    background-color: #101010 !important;
+}
+
+rect[mask="url(#svg-mask-status-online)"] {
+    fill: #80898b;
+}
+
+rect[mask="url(#svg-mask-status-idle)"] {
+    fill: #c19a9c;
+}
+
+rect[mask="url(#svg-mask-status-dnd)"] {
+    fill: #e32649;
+}
+
+rect[mask="url(#svg-mask-status-offline)"] {
+    fill: #a5b9be;
+}
+
+/* hljs */
+/* stolen from https://github.com/x6r/dracula/blob/main/addons/hljs-styling.scss :D */
+:root {
+  /* ---- Default Colors -- */
+  --background: var(--background-secondary);
+  --text-default: #c6cdd0;
+  --color-1: #e32649;
+  --color-2: #c19a9c;
+  --color-3: #c19a9c;
+  --color-4: #c6cdd0;
+  --color-5: #a5b9be;
+  --color-6: #c19a9c;
+  --color-7: #a5b9be;
+  --color-8: #c6cdd0;
+  --color-9: #e7e8e6;
+  --color-10: #c6cdd0;
+  --color-11: #e7e8e6;
+  /* ---- HLJS Default -- */
+  --hljs-attribute: var(--color-7);
+  --hljs-nomarkup: var(--color-8);
+  --hljs-variable: var(--color-11);
+  --hljs-meta: var(--color-8);
+  --hljs-meta-string: var(--color-4);
+  --hljs-meta-keyword: var(--hljs-meta);
+  --hljs-literal: var(--color-2);
+  --hljs-section: var(--color-9);
+  --hljs-number: var(--color-2);
+  --hljs-name: var(--color-4);
+  --hljs-selector-tag: var(--color-4);
+  --hljs-selector-class: var(--color-9);
+  --hljs-selector-attr: var(--color-7);
+  --hljs-selector-pseudo: var(--color-7);
+  --hljs-selector-id: var(--hljs-selector-class);
+  --hljs-keyword: var(--color-10);
+  --hljs-built_in: var(--color-3);
+  --hljs-title: var(--color-9);
+  --hljs-link: var(--color-5);
+  --hljs-bullet: var(--color-10);
+  --hljs-symbol: var(--color-1);
+  --hljs-addition: var(--color-1);
+  --hljs-deletion: var(--color-5);
+  --hljs-attr: var(--color-2);
+  --hljs-punctuation: var(--text-default);
+  --hljs-regexp: var(--color-6);
+  --hljs-type: var(--color-10);
+  --hljs-operator: var(--color-10);
+  --hljs-rest_arg: var(--text-default);
+  --hljs-template-variable: var(--color-11);
+  /* ---- HLJS Specific -- */
+  /* --> Params */
+  --hljs-params: var(--text-default);
+  --hljs-params-attr: var(--hljs-params);
+  /* --> Comment */
+  --hljs-comment: #80898b;
+  --hljs-comment-doctag: var(--hljs-comment);
+  /* --> String */
+  --hljs-string: var(--color-4);
+  --hljs-string-subst: var(--color-5);
+  --hljs-string-template-variable: var(--color-2);
+  /* --> Tag */
+  --hljs-tag: var(--color-7);
+  --hljs-tag-name: var(--color-10);
+  --hljs-tag-attr: var(--color-5);
+  /* --> Function */
+  --hljs-function: var(--text-default);
+  --hljs-function-keyword: var(--hljs-keyword);
+  --hljs-function-title: var(--hljs-title);
+  --hljs-function-params: var(--hljs-params);
+  --hljs-function-literal: var(--hljs-literal);
+  --hljs-function-operator: var(--hljs-operator);
+  /* --> Class */
+  --hljs-class: var(--text-default);
+  --hljs-class-keyword: var(--color-6);
+  --hljs-class-title: var(--color-7);
+}
+
+#app-mount .hljs {
+  font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", var(--font-code),
+    monospace;
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  padding: 15px 20px;
+  border-radius: 5px;
+}
+
+#app-mount .codeLine-3a3dbd {
+  color: var(--text-default);
+}
+
+#app-mount .hljs-comment {
+  color: var(--hljs-comment);
+}
+
+#app-mount .hljs-attribute {
+  color: var(--hljs-attribute);
+}
+
+#app-mount .hljs-nomarkup {
+  color: var(--hljs-nomarkup);
+}
+
+#app-mount .hljs-variable {
+  color: var(--hljs-variable);
+}
+
+#app-mount .hljs-meta {
+  color: var(--hljs-meta);
+}
+
+#app-mount .hljs-meta-string {
+  color: var(--hljs-meta-string);
+}
+
+#app-mount .hljs-meta-keyword {
+  color: var(--hljs-meta-keyword);
+}
+
+#app-mount .hljs-literal {
+  color: var(--hljs-literal);
+}
+
+#app-mount .hljs-string {
+  color: var(--hljs-string);
+}
+
+#app-mount .hljs-section {
+  color: var(--hljs-section);
+}
+
+#app-mount .hljs-number {
+  color: var(--hljs-number);
+}
+
+#app-mount .hljs-tag {
+  color: var(--hljs-tag);
+}
+
+#app-mount .hljs-name {
+  color: var(--hljs-name);
+}
+
+#app-mount .hljs-selector-tag {
+  color: var(--hljs-selector-tag);
+}
+
+#app-mount .hljs-selector-class {
+  color: var(--hljs-selector-class);
+}
+
+#app-mount .hljs-selector-attr {
+  color: var(--hljs-selector-attr);
+}
+
+#app-mount .hljs-selector-pseudo {
+  color: var(--hljs-selector-pseudo);
+}
+
+#app-mount :not(.hljs-function) > .hljs-keyword {
+  color: var(--color10);
+  font-style: italic;
+}
+
+#app-mount .hljs-function {
+  color: var(--hljs-function);
+}
+
+#app-mount .hljs-built_in {
+  color: var(--hljsbuilt_in);
+}
+
+#app-mount .hljs-title {
+  color: var(--hljs-title);
+}
+
+#app-mount .hljs-link {
+  color: var(--hljs-link);
+}
+
+#app-mount .hljs-bullet {
+  color: var(--hljs-bullet);
+}
+
+#app-mount .hljs-symbol {
+  color: var(--hljs-symbol);
+}
+
+#app-mount .hljs-addition {
+  color: var(--hljs-addition);
+}
+
+#app-mount .hljs-deletion {
+  color: var(--hljs-deletion);
+}
+
+#app-mount .hljs-attr {
+  color: var(--hljs-attr);
+}
+
+#app-mount .hljs-punctuation {
+  color: var(--hljs-punctuation);
+}
+
+#app-mount .hljs-regexp {
+  color: var(--hljs-regexp);
+}
+
+#app-mount .hljs-type {
+  color: var(--hljs-type);
+}
+
+#app-mount .hljs-selector-id {
+  color: var(--hljs-selector-id);
+}
+
+#app-mount .hljs-params {
+  color: var(--hljs-params);
+}
+
+#app-mount .hljs-operator {
+  color: var(--hljs-operator);
+}
+
+#app-mount .hljs-rest_arg {
+  color: var(--hljs-rest_arg);
+}
+
+#app-mount .hljs-template-variable {
+  color: var(--hljs-template-variable);
+}
+
+#app-mount .hljs-comment .hljs-doctag {
+  color: var(--hljs-comment-doctag);
+}
+
+#app-mount .hljs-params .hljs-attr {
+  color: var(--hljs-params-attr);
+}
+
+#app-mount .hljs-string .hljs-subst {
+  color: var(--hljs-string-subst);
+}
+
+#app-mount .hljs-string .hljs-template-variable {
+  color: var(--hljs-string-template-variable);
+}
+
+#app-mount .hljs-tag .hljs-name {
+  color: var(--hljs-tag-name);
+}
+
+#app-mount .hljs-tag .hljs-attr {
+  color: var(--hljs-tag-attr);
+}
+
+#app-mount .hljs-function .hljs-keyword {
+  color: var(--hljs-function-keyword);
+}
+
+#app-mount .hljs-function .hljs-title {
+  color: var(--hljs-function-title);
+}
+
+#app-mount .hljs-function .hljs-literal {
+  color: var(--hljs-function-literal);
+}
+
+#app-mount .hljs-function .hljs-params {
+  color: var(--hljs-function-params);
+}
+
+#app-mount .hljs-function .hljs-operator {
+  color: var(--hljs-function-operator);
+}
+
+#app-mount .hljs-class .hljs-keyword {
+  color: var(--hljs-class-keyword);
+}
+
+#app-mount .hljs-class .hljs-title {
+  color: var(--hljs-class-title);
+}
+
+/* Haskell Specific Syntax */
+#app-mount .hs .hljs-type {
+  color: var(--color-7);
+}
+
+/* Lua Specific Syntax */
+#app-mount .lua .hljs-built_in {
+  color: var(--color-7);
+}
+
+/* Clang Specific Syntax */
+#app-mount .c .hljs-keyword {
+  color: var(--color-7);
+}
+#app-mount .c .hljs-built_in {
+  color: var(--color-9);
+}
+#app-mount .c > .hljs-keyword {
+  color: var(--color-10);
+}
+
+/* CSS Specific Syntax */
+#app-mount .css .hljs-built_in {
+  color: var(--color-5);
+}
+
+/* Rust Specific Syntax */
+#app-mount .rust .hljs-built_in {
+  color: var(--color-7);
+}
+
+/* PHP Specific Syntax */
+#app-mount .php .hljs-variable {
+  color: var(--color-10);
+}

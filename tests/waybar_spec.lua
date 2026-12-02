@@ -3,10 +3,11 @@ local Util = require("tokyofire.util")
 local Waybar = require("tokyofire.extra.waybar")
 
 describe("Waybar extra", function()
-  for _, style in ipairs({ "fire", "whitefire", "hell", "mono" }) do
+  for _, style in ipairs({ "fire", "whitefire", "hell", "mono", "silver" }) do
     it("generates the " .. style .. " theme without mutating the palette", function()
       local colors = Colors.setup({ style = style })
-      colors._style_name = "Tokyo Fire " .. (style == "whitefire" and "White Fire" or style:gsub("^%l", string.upper))
+      local name = ({ whitefire = "White Fire", silver = "Silver Sovereign" })[style] or style:gsub("^%l", string.upper)
+      colors._style_name = "Tokyo Fire " .. name
       colors._upstream_url = "https://github.com/mrl00/tokyofire.nvim/raw/main/extras/waybar/tokyofire_"
         .. style
         .. ".css"

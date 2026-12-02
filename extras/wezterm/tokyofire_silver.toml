@@ -1,0 +1,45 @@
+[colors]
+foreground = "#e7e8e6"
+background = "#101010"
+cursor_bg = "#e7e8e6"
+cursor_border = "#e7e8e6"
+cursor_fg = "#101010"
+selection_bg = "#1e2021"
+selection_fg = "#e7e8e6"
+split = "#e7e8e6"
+compose_cursor = "#c19a9c"
+scrollbar_thumb = "#1c1d1d"
+
+ansi = ["#0d0d0d", "#e32649", "#c6cdd0", "#c19a9c", "#e7e8e6", "#c6cdd0", "#c6cdd0", "#c6cdd0"]
+brights = ["#34383a", "#f63555", "#d6dbdd", "#c9a9ab", "#f6f6f5", "#d6dbdd", "#d6dbdd", "#e7e8e6"]
+
+[colors.tab_bar]
+inactive_tab_edge = "#101010"
+background = "#101010"
+
+[colors.tab_bar.active_tab]
+fg_color = "#101010"
+bg_color = "#e7e8e6"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#80898b"
+bg_color = "#1c1d1d"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#e7e8e6"
+bg_color = "#1c1d1d"
+# intensity = "Bold"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#e7e8e6"
+bg_color = "#101010"
+intensity = "Bold"
+
+[colors.tab_bar.new_tab]
+fg_color = "#e7e8e6"
+bg_color = "#101010"
+
+[metadata]
+aliases = []
+author = "folke"
+name = "tokyofire_silver"

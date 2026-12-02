@@ -1,0 +1,28 @@
+{
+  "name": "Tokyo Fire Silver Sovereign",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#101010",
+    "colorPaletteOverrides": [
+      "#0d0d0d",
+      "#e32649",
+      "#c6cdd0",
+      "#c19a9c",
+      "#e7e8e6",
+      "#c6cdd0",
+      "#c6cdd0",
+      "#c6cdd0",
+      "#34383a",
+      "#f63555",
+      "#d6dbdd",
+      "#c9a9ab",
+      "#f6f6f5",
+      "#d6dbdd",
+      "#d6dbdd",
+      "#e7e8e6"
+    ],
+    "cursorColor": "#e7e8e6",
+    "foregroundColor": "#e7e8e6"
+  }
+}
+

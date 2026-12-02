@@ -1,0 +1,22 @@
+// Tokyofire Zellij Colors
+// Add this file to your `CONFIG_DIR/themes` directory as described here:
+// https://zellij.dev/documentation/themes#getting-zellij-to-pick-up-the-theme
+
+themes {
+    tokyofire_silver {
+        fg "#e7e8e6"
+        bg "#1c1d1d"
+        // Black should match the terminal background color
+        // This ensures the top and bottom bars are transparent
+        black "#101010"
+        red "#e32649"
+        green "#c6cdd0"
+        yellow "#c19a9c"
+        blue "#e7e8e6"
+        magenta "#c6cdd0"
+        cyan "#c6cdd0"
+        white "#c6cdd0"
+        orange "#c19a9c"
+    }
+}
+

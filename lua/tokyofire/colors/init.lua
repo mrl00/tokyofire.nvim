@@ -74,23 +74,28 @@ function M.setup(opts)
     colors.red,
   }
 
+  -- Keep Silver Sovereign's bright terminal colors muted rather than neon.
+  local function brighten(color)
+    return Util.brighten(color, nil, opts.style == "silver" and 0 or nil)
+  end
+
   -- stylua: ignore
   --- @class TerminalColors
   colors.terminal = {
     black          = colors.black,
     black_bright   = colors.terminal_black,
     red            = colors.red,
-    red_bright     = Util.brighten(colors.red),
+    red_bright     = brighten(colors.red),
     green          = colors.green,
-    green_bright   = Util.brighten(colors.green),
+    green_bright   = brighten(colors.green),
     yellow         = colors.yellow,
-    yellow_bright  = Util.brighten(colors.yellow),
+    yellow_bright  = brighten(colors.yellow),
     blue           = colors.blue,
-    blue_bright    = Util.brighten(colors.blue),
+    blue_bright    = brighten(colors.blue),
     magenta        = colors.magenta,
-    magenta_bright = Util.brighten(colors.magenta),
+    magenta_bright = brighten(colors.magenta),
     cyan           = colors.cyan,
-    cyan_bright    = Util.brighten(colors.cyan),
+    cyan_bright    = brighten(colors.cyan),
     white          = colors.fg_dark,
     white_bright   = colors.fg,
   }

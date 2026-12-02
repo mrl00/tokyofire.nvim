@@ -1,0 +1,25 @@
+// Add the following object to your Windows Terminal configuration
+// https://learn.microsoft.com/en-us/windows/terminal/customize-settings/color-schemes#creating-your-own-color-scheme
+{
+    "background": "#101010",
+    "black": "#0d0d0d",
+    "blue": "#e7e8e6",
+    "brightBlack": "#34383a",
+    "brightBlue": "#e7e8e6",
+    "brightCyan": "#c6cdd0",
+    "brightGreen": "#c6cdd0",
+    "brightPurple": "#f4f4f2",
+    "brightRed": "#e32649",
+    "brightWhite": "#e7e8e6",
+    "brightYellow": "#c19a9c",
+    "cursorColor": "#e7e8e6",
+    "cyan": "#c6cdd0",
+    "foreground": "#e7e8e6",
+    "green": "#c6cdd0",
+    "name": "Tokyo Fire Silver Sovereign",
+    "purple": "#c6cdd0",
+    "red": "#e32649",
+    "selectionBackground": "#1e2021",
+    "white": "#c6cdd0",
+    "yellow": "#c19a9c"
+}

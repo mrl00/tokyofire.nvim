@@ -35,7 +35,7 @@ FEATURES                                *tokyofire.nvim-tokyo-fire-features*
 - Terminal colors.
 - Supports all major plugins.
 - Provides TokyoFire extras for numerous other applications.
-- Four styles: `fire` (default), `whitefire`, `hell`, and `mono` (grayscale).
+- Five styles: `fire` (default), `whitefire`, `hell`, `mono`, and `silver` (Silver Sovereign).
 
 Supported Plugins ~
 
@@ -316,6 +316,7 @@ USAGE                                      *tokyofire.nvim-tokyo-fire-usage*
     colorscheme tokyofire-whitefire
     colorscheme tokyofire-hell
     colorscheme tokyofire-mono
+    colorscheme tokyofire-silver
 <
 
 Some plugins need extra configuration to work with **TokyoFire**.
@@ -362,7 +363,9 @@ CONFIGURATION                      *tokyofire.nvim-tokyo-fire-configuration*
 
   [!IMPORTANT] Set the configuration **BEFORE** loading the color scheme with
   `colorscheme tokyofire`.
-The theme offers four styles: `fire`, `whitefire`, `hell`, and `mono`.
+The theme offers five styles: `fire`, `whitefire`, `hell`, `mono`, and `silver`.
+The `silver` style is Silver Sovereign: obsidian, polished silver, rose, and ruby,
+matching the personal Starship Silver Sovereign palette.
 The `mono` style uses a black background, white foreground, and grayscale
 details without colored accents. Extras include Ghostty's `tokyofire_mono`.
 
@@ -379,7 +382,7 @@ Default Options ~
     ---@field on_colors fun(colors: ColorScheme)
     ---@field on_highlights fun(highlights: tokyofire.Highlights, colors: ColorScheme)
     M.defaults = {
-      style = "fire", -- Available: `fire`, `whitefire`, `hell`, and `mono`
+      style = "fire", -- Available: `fire`, `whitefire`, `hell`, `mono`, and `silver`
       transparent = false, -- Enable this to disable setting the background color
       terminal_colors = true, -- Configure the colors used when opening a `:terminal` in Neovim
       styles = {

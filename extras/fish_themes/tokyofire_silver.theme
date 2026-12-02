@@ -1,0 +1,25 @@
+# TokyoFire
+
+# Syntax Highlighting Colors
+fish_color_normal e7e8e6
+fish_color_command c6cdd0
+fish_color_keyword c6cdd0
+fish_color_quote c19a9c
+fish_color_redirection e7e8e6
+fish_color_end c19a9c
+fish_color_option c6cdd0
+fish_color_error e32649
+fish_color_param f4f4f2
+fish_color_comment 80898b
+fish_color_selection --background=1e2021
+fish_color_search_match --background=1e2021
+fish_color_operator c6cdd0
+fish_color_escape c6cdd0
+fish_color_autosuggestion 80898b
+
+# Completion Pager Colors
+fish_pager_color_progress 80898b
+fish_pager_color_prefix c6cdd0
+fish_pager_color_completion e7e8e6
+fish_pager_color_description 80898b
+fish_pager_color_selected_background --background=1e2021

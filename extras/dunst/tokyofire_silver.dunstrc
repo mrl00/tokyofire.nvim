@@ -1,0 +1,17 @@
+# TokyoFire colors for dunst
+# For more configuration options see https://github.com/dunst-project/dunst/blob/master/dunstrc
+
+[urgency_low]
+    background = "#101010"
+    foreground = "#e7e8e6"
+    frame_color = "#e7e8e6"
+
+[urgency_normal]
+    background = "#101010"
+    foreground = "#e7e8e6"
+    frame_color = "#e7e8e6"
+
+[urgency_critical]
+    background = "#1c1d1d"
+    foreground = "#e32649"
+    frame_color = "#e32649"

@@ -1,0 +1,26 @@
+{
+    "name": "Tokyo Fire Silver Sovereign",
+    "comment": "",
+    "use-theme-colors": false,
+    "foreground-color": "#e7e8e6",
+    "background-color": "#101010",
+    "palette": [
+        "#0d0d0d",
+        "#e32649",
+        "#c6cdd0",
+        "#c19a9c",
+        "#e7e8e6",
+        "#c6cdd0",
+        "#c6cdd0",
+        "#c6cdd0",
+        "#34383a",
+        "#e32649",
+        "#c6cdd0",
+        "#c19a9c",
+        "#e7e8e6",
+        "#c6cdd0",
+        "#c6cdd0",
+        "#e7e8e6"
+    ]
+}
+  

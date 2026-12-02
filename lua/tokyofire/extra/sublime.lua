@@ -7,7 +7,15 @@ function M.generate(colors)
   colors.error_bg = util.blend_bg(colors.error, 0.1)
   colors.warning_bg = util.blend_bg(colors.warning, 0.1)
   colors.info_bg = util.blend_bg(colors.info, 0.1)
-  local sublime = util.template(M.template, colors)
+  local template = M.template
+  -- Neutralize legacy fixed colors before applying the Silver Sovereign palette.
+  if colors._style == "silver" then
+    template = template:gsub("#(%x%x)(%x%x)(%x%x)", function(r, g, b)
+      local lightness = (tonumber(r, 16) * 0.2126 + tonumber(g, 16) * 0.7152 + tonumber(b, 16) * 0.0722) / 255
+      return util.blend(colors.fg, lightness, colors.bg)
+    end)
+  end
+  local sublime = util.template(template, colors)
   -- Legacy template literals must also stay achromatic in the mono style.
   if colors._style == "mono" then
     sublime = sublime:gsub("#(%x%x)(%x%x)(%x%x)", function(r, g, b)

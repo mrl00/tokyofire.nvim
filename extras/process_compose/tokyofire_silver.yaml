@@ -1,0 +1,36 @@
+style:
+  name: tokyofire_silver
+  body:
+    fgColor: '#e7e8e6'
+    bgColor: '#101010'
+    secondaryTextColor: '#c6cdd0'
+    tertiaryTextColor: '#c6cdd0'
+    borderColor: '#34383a'
+  stat_table:
+    keyFgColor: '#c19a9c'
+    valueFgColor: '#e7e8e6'
+    logoColor: '#c19a9c'
+  proc_table:
+    fgColor: '#e7e8e6'
+    fgWarning: '#c19a9c'
+    fgPending: '#80898b'
+    fgCompleted: '#c6cdd0'
+    fgError: '#e32649'
+    headerFgColor: '#e7e8e6'
+  help:
+    fgColor: '#a5b9be'
+    keyColor: '#e7e8e6'
+    hlColor: '#c6cdd0'
+    categoryFgColor: '#c6cdd0'
+  dialog:
+    fgColor: '#a5b9be'
+    bgColor: '#0d0d0d'
+    contrastBgColor: '#101010'
+    attentionBgColor: '#e32649'
+    buttonFgColor: '#0d0d0d'
+    buttonBgColor: '#1c1d1d'
+    buttonFocusFgColor: '#0d0d0d'
+    buttonFocusBgColor: '#e7e8e6'
+    labelFgColor: '#c19a9c'
+    fieldFgColor: '#0d0d0d'
+    fieldBgColor: '#34383a'

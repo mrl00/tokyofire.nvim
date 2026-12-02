@@ -27,7 +27,7 @@ function M.generate(colors)
       "${terminal.blue_bright}",
       "${terminal.magenta_bright}",
       "${terminal.cyan_bright}",
-      "${terminal.white_bright}",
+      "${terminal.white_bright}"
     ],
     "cursorColor": "${fg}",
     "foregroundColor": "${fg}"

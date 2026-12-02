@@ -3,7 +3,7 @@
 This directory includes both generated themes and a personal configuration
 snapshot:
 
-- `tokyofire_*.toml`: TokyoFire themes for `fire`, `whitefire`, `hell`, and `mono`.
+- `tokyofire_*.toml`: TokyoFire themes for `fire`, `whitefire`, `hell`, `mono`, and `silver`.
   To use only a theme, copy the desired file to your Yazi configuration directory
   as `theme.toml`.
 - `config/`: the current **Yazi 26.9.1** configuration, including its original

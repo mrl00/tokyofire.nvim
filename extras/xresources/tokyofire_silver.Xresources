@@ -1,0 +1,23 @@
+! TokyoFire colors for Xresources
+
+*background: #101010
+*foreground: #e7e8e6
+
+*color0: #0d0d0d
+*color1: #e32649
+*color2: #c6cdd0
+*color3: #c19a9c
+*color4: #e7e8e6
+*color5: #c6cdd0
+*color6: #c6cdd0
+*color7: #c6cdd0
+
+*color8: #34383a
+*color9: #e32649
+*color10: #c6cdd0
+*color11: #c19a9c
+*color12: #e7e8e6
+*color13: #c6cdd0
+*color14: #c6cdd0
+*color15: #e7e8e6
+ 
