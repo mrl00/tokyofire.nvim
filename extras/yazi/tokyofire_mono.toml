@@ -150,11 +150,11 @@ rules = [
 	# { mime = "inode/x-empty", fg = "#f0f0f0" },
 
 	# Special files
-	{ name = "*", is = "orphan", bg = "#f0f0f0" },
-	{ name = "*", is = "exec"  , fg = "#c8c8c8" },
+	{ url = "*", is = "orphan", bg = "#f0f0f0" },
+	{ url = "*", is = "exec"  , fg = "#c8c8c8" },
 
 	# Fallback
-	{ name = "*/", fg = "#ffffff" },
-	{ name = "*", fg = "#ffffff" }
+	{ url = "*/", fg = "#ffffff" },
+	{ url = "*", fg = "#ffffff" }
 ]
     
